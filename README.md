@@ -10,10 +10,10 @@
 ---
 
 ### 🔧 Tech Stack & Interests
-- **Web Development**: HTML5, CSS, Tailwind  
-- **Programming**: Python (beginner → intermediate path)  
-- **Databases**: MySQL, SQL normalization & schema design  
-- **Blockchain/Web3**: Sui Move, Smart Contracts, Decentralized Apps  
+- **Web Development**: HTML5, CSS, Tailwind, React js  
+- **Programming**: Python, Javascript 
+- **Databases**: MySQL and MONGODB
+- **Blockchain/Web3**: Sui Move, Smart Contracts, Decentralized Apps and Solidity
 - **Medical/Health-Tech**: Applying databases, data analysis, and blockchain to medical challenges  
 - **Creative Projects**: Futuristic neon portfolio sites, interactive learning projects, game design  
 
