@@ -1,11 +1,10 @@
 # 👋 Hi, I’m @Machajose  
 
-- 👀 I’m interested in **Blockchain/Web3, Medical Research Applications, Web Development, Databases, and Game Development**  
-- 🌱 I’m currently learning **CSS, Python, SQL (Database Design & Programming), and Smart Contracts on Sui**  
+- 👀 I’m interested in **Blockchain/Web3, Medical Research Applications, Web Development and Databases**    
 - 💞️ I’m looking to collaborate on **Web3 projects, health-tech innovations, and open-source educational tools**  
 - 📫 How to reach me: **[machajose608@gmail.com/]**  
 - 😄 Pronouns: **He/Him**  
-- ⚡ Fun fact: My projects range from **solar-powered grocery solutions (Fresh Haven)** and **T-shirt e-commerce** to **Web3 multiplayer games** and exploring **Medical + Blockchain integrations** 🚀  
+- ⚡ Fun fact: My projects range from **solar-powered grocery solutions (Fresh Haven)** and **T-shirt e-commerce** to **Web3 multiplayer games** and exploring **Medical + Blockchain/Emerging Technology integrations ** 🚀  
 
 ---
 
@@ -13,8 +12,7 @@
 - **Web Development**: HTML5, CSS, Tailwind, React js  
 - **Programming**: Python, Javascript 
 - **Databases**: MySQL and MONGODB
-- **Blockchain/Web3**: Sui Move, Smart Contracts, Decentralized Apps and Solidity
-- **Medical/Health-Tech**: Applying databases, data analysis, and blockchain to medical challenges  
+- **Medical/Health-Tech**: Applying databases, data analysis, and new technology to medical challenges  
 - **Creative Projects**: Futuristic neon portfolio sites, interactive learning projects, game design  
 
 ---
@@ -24,7 +22,8 @@
 - 👕 **T-shirt Store** → E-commerce site for branded & custom shirts  
 - 🎮 **Kaboom Web3 Game** → A blockchain-based multiplayer mini-militia concept  
 - 🏥 **Medical + Blockchain Concepts** → Exploring how blockchain can support secure medical data and research  
-- 🖥 **Personal Portfolio** → Futuristic neon-themed developer portfolio  
+- 🖥 **Personal Portfolio** → Futuristic neon-themed developer portfolio
+-    **Hakiki** -> An intelligent layer to Hospital Claims 
 
 ---
 
