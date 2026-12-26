@@ -22,19 +22,21 @@ My part in Hakiki: I spoke with claims officers about the problem and, with my t
 <a href="https://github.com/mutmedicallab/MLS-Website"><img src="./assets/mutmlsa.svg" alt="MUTMLSA students' association website." width="49%" /></a>
 </p>
 
-Also: [Maabara Game](https://github.com/mutmedicallab/Maabara-Game-), a live quiz for the medical lab community, and Goat Sentry, a home security system with Telegram alerts.
+<p>
+<a href="https://github.com/mutmedicallab/Maabara-Game-"><img src="./assets/maabara.svg" alt="Maabara Game, a live quiz for the medical lab community." width="49%" /></a>
+<img src="./assets/sentry.svg" alt="Goat Sentry, home security with Telegram alerts." width="49%" />
+</p>
 
 ## Tools I work with
 
-**Web:** JavaScript, React, Vite, Tailwind CSS  
-**Backend and data:** Python, FastAPI, SQL, Supabase, Oracle Autonomous Database  
-**AI:** Gemini, Groq, YOLO  
-**Blockchain:** Solana and Avalanche test networks
+<img src="./assets/tools.svg" alt="Web: JavaScript, React, Vite, Tailwind CSS. Backend and data: Python, FastAPI, SQL, Supabase, Oracle Autonomous Database. AI: Gemini, Groq, YOLO. Blockchain: Solana and Avalanche test networks." width="100%" />
 
 ## Beyond code
 
-- Blockchain Lead, Murang'a University Tech Community
-- Sergeant at Arms, Medical Laboratory Students Association
+<p>
+<img src="./assets/lead-tech.svg" alt="Blockchain Lead, Murang'a University Tech Community" width="49%" />
+<img src="./assets/lead-mls.svg" alt="Sergeant at Arms, Medical Laboratory Students Association" width="49%" />
+</p>
 
 ## Activity
 
