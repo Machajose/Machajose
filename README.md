@@ -1,59 +1,43 @@
-<img src="https://www.gitskins.com/api/section/hero?username=Machajose&theme=aurora&mode=dark" alt="Joseph Macharia profile banner" width="100%" />
+<img src="./assets/banner.svg" alt="Joseph Macharia. I learn at the lab bench. Then I build what's missing." width="100%" />
 
-# Hi, I'm Joseph Macharia 👋
-
-**Medical Laboratory Sciences student building health technology in Kenya.**
-
-I'm in my fourth year at Murang'a University of Technology. I learn how laboratories and hospitals work from the inside, then build software for the problems I see there.
+I'm a fourth-year Medical Laboratory Sciences student at Murang'a University of Technology. I learn how laboratories and hospitals work from the inside, then build software for the problems I see there.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/joseph-macharia-35a276361)
 [![Email](https://img.shields.io/badge/Email-machajose608-D14836?logo=gmail&logoColor=white)](mailto:machajose608@gmail.com)
 
-<img src="https://www.gitskins.com/api/section/highlights?username=Machajose&theme=aurora&items=Health%3A%3ALaboratory%20and%20clinical%20attachment%7CBuild%3A%3AWeb%2C%20AI%20and%20data%7CLead%3A%3AStudents%20and%20tech%20community" alt="Health, build and lead" width="100%" />
+<img src="./assets/highlights.svg" alt="Health, build and lead" width="100%" />
 
----
+## Featured
 
-## 🩺 Hakiki: checking hospital claims before submission
+<a href="https://github.com/Linnnetteseven/claimsense"><img src="./assets/hakiki.svg" alt="Hakiki checks health insurance claims before submission. Second place, Digital Health Financing Hackathon, July 2026." width="100%" /></a>
 
-During my clinical attachment, claims officers showed us how avoidable errors delay the money hospitals depend on. Hakiki checks a draft Social Health Authority (SHA) claim, scores its readiness and explains each problem in plain language. The claims officer makes the final decision.
+My part in Hakiki: I spoke with claims officers about the problem and, with my team, interviewed county insurance leaders. Our backend engineer did most of the technical build.
 
-**My part:** I spoke with claims officers about the problem and, with my team, interviewed county insurance leaders. Our backend engineer did most of the technical build.
+## More projects
 
-🏆 Second place, Digital Health Financing Hackathon (July 2026)
+<p>
+<a href="https://github.com/Machajose/Hakika_Solana"><img src="./assets/hakika.svg" alt="Hakika: certificate verification by QR code. Team project." width="49%" /></a>
+<a href="https://github.com/Machajose/harvestly"><img src="./assets/harvestly.svg" alt="Harvestly: spoilage warnings for maize farmers. Team of five." width="49%" /></a>
+<a href="https://github.com/Machajose/Mwili_UI"><img src="./assets/atlas.svg" alt="Anatomy Atlas: 3D anatomy study tool in development." width="49%" /></a>
+<a href="https://github.com/mutmedicallab/MLS-Website"><img src="./assets/mutmlsa.svg" alt="MUTMLSA students' association website." width="49%" /></a>
+</p>
 
-`FastAPI` `React` `Gemini` `FHIR` `openIMIS` → [**View the code**](https://github.com/Linnnetteseven/claimsense)
+Also: [Maabara Game](https://github.com/mutmedicallab/Maabara-Game-), a live quiz for the medical lab community, and Goat Sentry, a home security system with Telegram alerts.
 
-## 🚀 More projects
+## Tools I work with
 
-| Project | What it does |
-|---|---|
-| [**Hakika**](https://github.com/Machajose/Hakika_Solana) | Team project. Scan a QR code to check whether a university certificate is genuine or revoked. Built on Solana; no personal data goes on-chain. |
-| [**Harvestly**](https://github.com/Machajose/harvestly) | Team project. A Telegram bot that warns maize farmers, in English or Swahili, when stored grain is at rising risk of spoilage. |
-| [**Anatomy Atlas**](https://github.com/Machajose/Mwili_UI) | A 3D anatomy study tool with quizzes. Working starter, with realistic models still being added. |
-| [**MUTMLSA website**](https://github.com/mutmedicallab/MLS-Website) | Membership, events and learning games for our medical lab students' association. |
-| [**Maabara Game**](https://github.com/mutmedicallab/Maabara-Game-) | A live quiz game for the medical lab community, played from players' phones. |
-| **Goat Sentry** | A home security system that detects activity on camera and sends Telegram alerts. |
-
-<img src="https://www.gitskins.com/api/section/projects?username=Machajose&theme=aurora" alt="Pinned projects" width="100%" />
-
-## 🛠️ Tools I work with
-
-**Web:** JavaScript · React · Vite · Tailwind CSS
-**Backend and data:** Python · FastAPI · SQL · Supabase · Oracle Autonomous Database
-**AI:** Gemini · Groq · YOLO
+**Web:** JavaScript, React, Vite, Tailwind CSS  
+**Backend and data:** Python, FastAPI, SQL, Supabase, Oracle Autonomous Database  
+**AI:** Gemini, Groq, YOLO  
 **Blockchain:** Solana and Avalanche test networks
 
-<img src="https://www.gitskins.com/api/section/stack?username=Machajose&theme=aurora" alt="Languages used in my repositories" width="100%" />
-
-## 📈 Activity
-
-<img src="https://www.gitskins.com/api/section/heatmap?username=Machajose&theme=aurora&style=snake" alt="Contribution snake" width="100%" />
-
-## 🤝 Beyond code
+## Beyond code
 
 - Blockchain Lead, Murang'a University Tech Community
 - Sergeant at Arms, Medical Laboratory Students Association
 
----
+## Activity
+
+<img src="https://raw.githubusercontent.com/Machajose/Machajose/output/snake.svg" alt="Contribution snake" width="100%" />
 
 *Open to health-tech scholarships and collaborations.*
