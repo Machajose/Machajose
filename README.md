@@ -4,6 +4,7 @@ I'm a fourth-year Medical Laboratory Sciences student at Murang'a University of 
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/joseph-macharia-35a276361)
 [![Email](https://img.shields.io/badge/Email-machajose608-D14836?logo=gmail&logoColor=white)](mailto:machajose608@gmail.com)
+[![Download CV](https://img.shields.io/badge/CV-Download-29AB87)](https://github.com/Machajose/Machajose/raw/main/cv.pdf)
 
 <img src="./assets/highlights.svg" alt="Health, build and lead" width="100%" />
 
